@@ -1,0 +1,18 @@
+.bg-light {
+    background-color: beige !important;
+}
+
+body{
+    font-family:monospace;
+    margin: 0 auto;
+    display: block;
+    justify-content: center;
+}
+
+#box{
+    background-color: rgb(252, 252, 252);
+    width: 400px;
+
+}
+
+
